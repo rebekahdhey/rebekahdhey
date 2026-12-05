@@ -59,11 +59,6 @@ Software Engineer &amp; Front-End Developer crafting sleek, responsive, and user
   <a href="mailto:rebekahdhey02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rebekahdhey&bg_color=0d1117&color=eb1405&line=eb1405&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/rebekahdhey">rebekahdhey</a></i></p>
